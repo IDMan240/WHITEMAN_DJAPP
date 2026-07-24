@@ -30,11 +30,9 @@ This working prototype proves that Artificial Intelligence can simplify DJ mixin
 
 # 📖 Project Overview
 
-```
 WHITEMAN_DJAPP is an AI-powered DJ platform designed to modernize music mixing. The application combines traditional DJ controls with Artificial Intelligence to provide smart recommendations, automatic BPM analysis, musical key detection, and intelligent transition assistance.
 
 The goal is to help both beginner and professional DJs perform with greater confidence, speed, and creativity while reducing the manual effort required during live performances.
-```
 
 ---
 
