@@ -1,6 +1,6 @@
 # 🎧 WHITEMAN_DJAPP
 
-An AI-powered web-based DJ application developed using **IBM Bob** as the primary AI-assisted development tool. WHITEMAN_DJAPP combines professional DJ mixing tools with artificial intelligence to help DJs create seamless transitions, discover compatible songs, analyze BPM and musical keys, and improve live performances.
+An AI-powered web-based DJ application developed using **IBM Bob** as the primary AI-assisted development tool. WHITEMAN_DJAPP combines professional DJ mixing tools with artificial intelligence to help DJs create seamless transitions, discover compatible songs, analyze BPM and musical keys, and improve live performances. 
 
 ---
 
